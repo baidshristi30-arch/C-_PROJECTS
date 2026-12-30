@@ -46,3 +46,20 @@ C++
 >This project was created to practise basic C++ programming concepts and understand how a simple ATM system works.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#PROJECT-3
+**Temperature Converter**
+
+A simple beginner-friendly temperature conversion application developed using C++ Language.It's basic features are:
+>Converts Celsius to Fahrenheit.
+>Converts Fahrenheit to Celsius.
+>Menu-driven interface.
+>Allows multiple conversions until the user exits.
+
+*Concepts Used for this:-*
+>C++ Functions,Arithmetic Operations,switch Statements,do-while Loop ,User Input and Output
+
+*Language Used:-*
+C++
+
+*Purpose:-*
+Created to practise C++ functions and understand temperature conversion formulas through a simple practical project.
